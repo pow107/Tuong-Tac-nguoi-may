@@ -1,0 +1,9 @@
+﻿course_code,course_name,category,credits,seats_left,schedule,difficulty
+INT3401,Trí tuệ nhân tạo nâng cao,Chuyên ngành,3,15,Thứ 2 (07:00 - 09:30),Advanced
+INT3402,Học máy và Khai phá dữ liệu,Chuyên ngành,3,8,Thứ 3 (09:30 - 12:00),Intermediate
+AI202,Nhập môn Machine Learning cơ bản,Chuyên ngành,3,12,Thứ 4 (07:00 - 09:30),Beginner
+PY100,Lập trình Python từ gốc cho người mất căn bản,Khóa học cải tiến,2,35,Tự học Online 24/7,Beginner
+MATH201,Xác suất thống kê cho Khoa học dữ liệu,Cơ sở ngành,3,10,Thứ 5 (13:00 - 15:30),Intermediate
+ENG102,Tiếng Anh chuyên ngành Công nghệ thông tin,Kỹ năng mềm,2,25,Thứ 6 (07:00 - 09:00),Beginner
+DB301,Hệ quản trị Cơ sở dữ liệu SQL nâng cao,Chuyên ngành,3,6,Thứ 7 (13:00 - 15:30),Intermediate
+WEB101,Phát triển Web căn bản với HTML/CSS/JS,Khóa học cải tiến,3,30,Tự học Online 24/7,Beginner
